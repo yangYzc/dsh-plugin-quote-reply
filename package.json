@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "DSH plugin: select text (划词) in a conversation, then quote it into the composer or reply in a new window.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangYzc/dsh-plugin-quote-reply.git"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
