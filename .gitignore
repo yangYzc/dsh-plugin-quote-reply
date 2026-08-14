@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output (built by `prepare` on install/publish; not committed)
+lib/
+
+# Logs
+*.log
+
+# Local tooling
+.npm-cache-local/
+.scaffold-tmp/
+dist/
