@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-quote-reply",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH plugin: select text (划词) in a conversation, then quote it into the composer or reply in a new window.",
   "license": "MIT",
   "repository": {
